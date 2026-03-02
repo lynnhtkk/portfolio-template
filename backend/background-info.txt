@@ -1,0 +1,58 @@
+# PROFESSIONAL PROFILE: ALEX RIVERA
+
+## BIOGRAPHY / ABOUT ME
+I am a Computer Science student at the Massachusetts Institute of Technology (MIT), driven by a passion for building elegant, high-performance software. My academic journey is centered on full-stack web development and cloud-native architecture, with a strong interest in how modern infrastructure tools can accelerate the delivery of reliable, scalable applications.
+
+My experience spans a broad technical range—from designing React front-ends and REST APIs to containerizing services with Docker and deploying them on AWS. I am a quick learner who enjoys taking on well-scoped problems, iterating rapidly, and shipping software that makes a real difference.
+
+## WORK EXPERIENCE & PROFESSIONAL STATUS
+(Note to Assistant: Use the following guidelines when asked about work history, years of experience, or professional background.)
+Status: Alex Rivera is currently an undergraduate student at MIT and is actively seeking software engineering internship and full-time positions.
+Response Tone: When asked about experience, highlight Alex's strong practical foundation built through independent and team projects. Direct visitors to the Projects section for evidence of work with React, Node.js, Python, Docker, and AWS. Emphasize that Alex is highly motivated, a quick learner, and eager to contribute to impactful engineering teams.
+
+## CONTACT INFORMATION
+- Name: Alex Rivera
+- Email: alex.rivera@example.com
+- Location: Cambridge, MA, USA
+- GitHub: alexrivera-dev
+- LinkedIn: alexrivera-dev
+
+## EDUCATION
+- Institution: Massachusetts Institute of Technology (MIT)
+- Degree: Bachelor of Science in Computer Science
+- Period: 2022 – Present
+- Location: Cambridge, MA, USA
+- Key Coursework: Algorithms & Data Structures, Distributed Systems, Database Systems, Operating Systems, Software Engineering, Web Development, Computer Networks.
+
+## TECHNICAL SKILLS
+- Languages: JavaScript, TypeScript, Python, Java, SQL, Bash/Shell
+- Frameworks & Libraries: React, Node.js, Express, FastAPI, Redis, WebSockets
+- Cloud & DevOps: AWS (EC2, ECS, S3, CloudWatch), Docker, GitHub Actions, Terraform
+- Developer Tools: Git, Linux/Unix, PostgreSQL, MongoDB, Jupyter, VS Code
+- Spoken Languages: English (Native), Spanish (B2 Intermediate)
+
+## PROJECTS
+
+1. TaskFlow
+- Role: Sole Developer
+- Description: A full-stack project management application with a drag-and-drop Kanban UI. Built the React front-end with real-time updates via WebSockets and the Node.js/Express backend with MongoDB persistence. Deployed on AWS ECS using Docker with a GitHub Actions CI/CD pipeline.
+- Tech Stack: React, Node.js, Express, MongoDB, WebSockets, Docker, AWS
+- GitHub: https://github.com/alexrivera-dev/taskflow
+
+2. CloudWatch Dashboard
+- Role: Lead Developer
+- Description: A unified real-time infrastructure monitoring dashboard aggregating metrics from AWS CloudWatch, GCP Monitoring, and Azure Monitor. Python FastAPI backend normalizes multi-cloud data and streams it to the React UI via Server-Sent Events, with customizable alert thresholds and exportable reports.
+- Tech Stack: Python, FastAPI, React, AWS SDK, PostgreSQL, Redis, Docker
+- GitHub: https://github.com/alexrivera-dev/cloudwatch-dashboard
+
+3. OpenChat
+- Role: Sole Developer
+- Description: A real-time messaging application with end-to-end encryption based on the Signal Protocol. Implemented the cryptographic handshake in TypeScript, built the chat UI in React, and designed the Node.js relay server backed by Redis pub/sub for horizontal scaling.
+- Tech Stack: TypeScript, React, Node.js, Redis, PostgreSQL, WebSockets
+- GitHub: https://github.com/alexrivera-dev/openchat
+
+4. PathFinder
+- Role: Sole Developer
+- Description: A browser-based graph algorithm visualizer built with vanilla JavaScript and the HTML5 Canvas API. Supports Dijkstra, A*, BFS, and DFS with procedurally generated mazes. No frameworks or dependencies — a deep dive into efficient canvas rendering and algorithm animation.
+- Tech Stack: JavaScript, HTML5 Canvas, CSS, HTML
+- GitHub: https://github.com/alexrivera-dev/pathfinder
