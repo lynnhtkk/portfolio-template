@@ -43,7 +43,10 @@ A decoupled static frontend and a Python/FastAPI backend.
 
 ## 🚀 Local Setup
 
-**1. Personalise your content** — update `frontend/index.html`, `frontend/script.js` (`projectsData`, name, terminal commands), and `backend/background-info.txt` with your own information.
+**1. Clone the repo**
+```bash
+git clone https://github.com/lynnhtkk/portfolio-template.git && cd portfolio-template
+```
 
 **2. Running Backend**
 
@@ -61,11 +64,10 @@ uvicorn main:app --reload --port 8000
 cd frontend
 python -m http.server 5500
 ```
-> Or use [**Live Server**](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) Extenstion if you are on VS Code.
 
 Open `http://localhost:5500`. If you're on VS Code, the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension works great too.
 
-> Set `API_URL` in `frontend/script.js` to `http://localhost:8000/api/chat` and add `http://localhost:5500` to the CORS origins in `backend/main.py`.
+> **NOTE:** For testing locally, make sure the `API_URL` constant in `frontend/script.js` is set to `http://localhost:8000/api/chat` and add `http://localhost:5500` to the CORS origins in `backend/main.py`.
 
 ---
 
